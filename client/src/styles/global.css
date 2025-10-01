@@ -1,0 +1,563 @@
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    /* Modern Color Palette - Inspired by Travel & Adventure */
+    --background: 220 38% 97%; /* Soft off-white */
+    --foreground: 220 25% 20%; /* Deep charcoal */
+    
+    /* Card Colors - Glassmorphism Ready */
+    --card: 0 0% 100%;
+    --card-foreground: 220 25% 20%;
+    --card-shadow: 0 4px 24px -2px rgba(0, 0, 0, 0.08), 0 8px 16px -8px rgba(0, 0, 0, 0.04);
+    --card-shadow-hover: 0 8px 32px -4px rgba(0, 0, 0, 0.12), 0 16px 24px -12px rgba(0, 0, 0, 0.08);
+    
+    /* Popover & Overlays */
+    --popover: 0 0% 100%;
+    --popover-foreground: 220 25% 20%;
+    
+    /* Primary - Travel Blue Gradient */
+    --primary: 221 83% 53%; /* Vibrant blue */
+    --primary-foreground: 0 0% 100%;
+    --primary-gradient: linear-gradient(135deg, hsl(221, 83%, 53%) 0%, hsl(246, 80%, 60%) 100%);
+    --primary-gradient-hover: linear-gradient(135deg, hsl(221, 83%, 45%) 0%, hsl(246, 80%, 50%) 100%);
+    
+    /* Secondary - Warm Sand */
+    --secondary: 35 45% 95%; /* Warm sand */
+    --secondary-foreground: 220 25% 20%;
+    --secondary-gradient: linear-gradient(135deg, hsl(35, 45%, 95%) 0%, hsl(30, 40%, 92%) 100%);
+    
+    /* Muted - Soft Gray */
+    --muted: 220 15% 92%;
+    --muted-foreground: 220 15% 55%;
+    
+    /* Accent - Sunset Orange */
+    --accent: 25 95% 60%; /* Sunset orange */
+    --accent-foreground: 0 0% 100%;
+    --accent-gradient: linear-gradient(135deg, hsl(25, 95%, 60%) 0%, hsl(15, 90%, 65%) 100%);
+    
+    /* Destructive - Coral Red */
+    --destructive: 0 85% 60%;
+    --destructive-foreground: 0 0% 100%;
+    
+    /* Border & Input */
+    --border: 220 15% 85%;
+    --input: 220 15% 90%;
+    --ring: 221 83% 53%;
+    
+    /* Radius - More Rounded */
+    --radius: 1rem;
+    --radius-sm: 0.5rem;
+    --radius-lg: 1.5rem;
+    --radius-xl: 2rem;
+    
+    /* Chart colors - Vibrant */
+    --chart-1: 221 83% 53%;
+    --chart-2: 246 80% 60%;
+    --chart-3: 25 95% 60%;
+    --chart-4: 168 76% 42%;
+    --chart-5: 280 80% 65%;
+    
+    /* Sidebar colors */
+    --sidebar-background: 220 25% 15%;
+    --sidebar-foreground: 220 15% 95%;
+    --sidebar-primary: 221 83% 53%;
+    --sidebar-primary-foreground: 0 0% 100%;
+    --sidebar-accent: 220 25% 25%;
+    --sidebar-accent-foreground: 220 15% 95%;
+    --sidebar-border: 220 25% 20%;
+    --sidebar-ring: 221 83% 53%;
+    
+    /* Glassmorphism */
+    --glass-bg: rgba(255, 255, 255, 0.25);
+    --glass-border: rgba(255, 255, 255, 0.18);
+    --glass-shadow: 0 8px 32px 0 rgba(31, 38, 135, 0.37);
+    
+    /* Animations */
+    --transition-fast: 0.15s cubic-bezier(0.4, 0, 0.2, 1);
+    --transition-normal: 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+    --transition-slow: 0.5s cubic-bezier(0.4, 0, 0.2, 1);
+  }
+
+  .dark {
+    /* Dark Mode - Deep Ocean */
+    --background: 220 25% 8%; /* Deep ocean blue */
+    --foreground: 220 15% 95%;
+    
+    /* Card Colors - Dark Glassmorphism */
+    --card: 220 25% 12%;
+    --card-foreground: 220 15% 95%;
+    --card-shadow: 0 4px 24px -2px rgba(0, 0, 0, 0.3), 0 8px 16px -8px rgba(0, 0, 0, 0.2);
+    --card-shadow-hover: 0 8px 32px -4px rgba(0, 0, 0, 0.4), 0 16px 24px -12px rgba(0, 0, 0, 0.3);
+    
+    /* Popover & Overlays */
+    --popover: 220 25% 15%;
+    --popover-foreground: 220 15% 95%;
+    
+    /* Primary - Electric Blue */
+    --primary: 221 83% 60%;
+    --primary-foreground: 0 0% 100%;
+    --primary-gradient: linear-gradient(135deg, hsl(221, 83%, 60%) 0%, hsl(246, 80%, 65%) 100%);
+    --primary-gradient-hover: linear-gradient(135deg, hsl(221, 83%, 70%) 0%, hsl(246, 80%, 75%) 100%);
+    
+    /* Secondary - Deep Slate */
+    --secondary: 220 20% 18%;
+    --secondary-foreground: 220 15% 95%;
+    --secondary-gradient: linear-gradient(135deg, hsl(220, 20%, 18%) 0%, hsl(220, 25%, 22%) 100%);
+    
+    /* Muted - Dark Gray */
+    --muted: 220 20% 25%;
+    --muted-foreground: 220 15% 65%;
+    
+    /* Accent - Sunset Orange */
+    --accent: 25 95% 65%;
+    --accent-foreground: 0 0% 100%;
+    --accent-gradient: linear-gradient(135deg, hsl(25, 95%, 65%) 0%, hsl(15, 90%, 70%) 100%);
+    
+    /* Destructive - Coral Red */
+    --destructive: 0 75% 55%;
+    --destructive-foreground: 0 0% 100%;
+    
+    /* Border & Input */
+    --border: 220 20% 30%;
+    --input: 220 20% 25%;
+    --ring: 221 83% 60%;
+    
+    /* Chart colors - Vibrant */
+    --chart-1: 221 83% 60%;
+    --chart-2: 246 80% 65%;
+    --chart-3: 25 95% 65%;
+    --chart-4: 168 76% 47%;
+    --chart-5: 280 80% 70%;
+    
+    /* Sidebar colors */
+    --sidebar-background: 220 25% 8%;
+    --sidebar-foreground: 220 15% 95%;
+    --sidebar-primary: 221 83% 60%;
+    --sidebar-primary-foreground: 0 0% 100%;
+    --sidebar-accent: 220 25% 18%;
+    --sidebar-accent-foreground: 220 15% 95%;
+    --sidebar-border: 220 25% 15%;
+    --sidebar-ring: 221 83% 60%;
+    
+    /* Glassmorphism */
+    --glass-bg: rgba(20, 25, 40, 0.4);
+    --glass-border: rgba(255, 255, 255, 0.1);
+    --glass-shadow: 0 8px 32px 0 rgba(0, 0, 0, 0.5);
+  }
+}
+
+@layer components {
+  /* Enhanced Button Variants */
+  .btn-gradient {
+    background: var(--primary-gradient);
+    border: none;
+    color: var(--primary-foreground);
+    transition: all var(--transition-normal);
+  }
+  
+  .btn-gradient:hover {
+    background: var(--primary-gradient-hover);
+    transform: translateY(-1px);
+    box-shadow: 0 8px 24px -4px rgba(0, 0, 0, 0.15);
+  }
+  
+  .btn-accent {
+    background: var(--accent-gradient);
+    border: none;
+    color: var(--accent-foreground);
+    transition: all var(--transition-normal);
+  }
+  
+  .btn-accent:hover {
+    transform: translateY(-1px);
+    box-shadow: 0 8px 24px -4px rgba(0, 0, 0, 0.15);
+  }
+  
+  /* Glass Cards */
+  .glass-card {
+    background: var(--glass-bg);
+    backdrop-filter: blur(16px);
+    -webkit-backdrop-filter: blur(16px);
+    border: 1px solid var(--glass-border);
+    box-shadow: var(--glass-shadow);
+    border-radius: var(--radius-lg);
+    transition: all var(--transition-normal);
+  }
+  
+  .glass-card:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 12px 40px -8px rgba(0, 0, 0, 0.2);
+  }
+  
+  /* Gradient Backgrounds */
+  .bg-gradient-travel {
+    background: linear-gradient(135deg, 
+      hsl(221, 83%, 95%) 0%, 
+      hsl(246, 80%, 95%) 25%, 
+      hsl(25, 95%, 95%) 50%, 
+      hsl(35, 45%, 95%) 75%, 
+      hsl(220, 38%, 97%) 100%
+    );
+  }
+  
+  .bg-gradient-hero {
+    background: linear-gradient(135deg, 
+      hsl(221, 83%, 60%) 0%, 
+      hsl(246, 80%, 65%) 40%, 
+      hsl(280, 80%, 65%) 100%
+    );
+  }
+  
+  .bg-gradient-sunset {
+    background: linear-gradient(135deg, 
+      hsl(25, 95%, 60%) 0%, 
+      hsl(15, 90%, 65%) 50%, 
+      hsl(35, 95%, 70%) 100%
+    );
+  }
+  
+  /* Text Gradients */
+  .text-gradient-primary {
+    background: var(--primary-gradient);
+    -webkit-background-clip: text;
+    background-clip: text;
+    -webkit-text-fill-color: transparent;
+  }
+  
+  .text-gradient-accent {
+    background: var(--accent-gradient);
+    -webkit-background-clip: text;
+    background-clip: text;
+    -webkit-text-fill-color: transparent;
+  }
+  
+  /* Enhanced Shadows */
+  .shadow-soft {
+    box-shadow: 0 2px 16px -2px rgba(0, 0, 0, 0.08), 0 4px 8px -4px rgba(0, 0, 0, 0.04);
+  }
+  
+  .shadow-medium {
+    box-shadow: 0 4px 24px -4px rgba(0, 0, 0, 0.12), 0 8px 16px -8px rgba(0, 0, 0, 0.08);
+  }
+  
+  .shadow-strong {
+    box-shadow: 0 8px 32px -8px rgba(0, 0, 0, 0.16), 0 16px 24px -16px rgba(0, 0, 0, 0.12);
+  }
+  
+  /* Hover Effects */
+  .hover-lift {
+    transition: all var(--transition-normal);
+  }
+  
+  .hover-lift:hover {
+    transform: translateY(-2px);
+    box-shadow: var(--card-shadow-hover);
+  }
+  
+  /* Loading Animations */
+  .animate-pulse-slow {
+    animation: pulse 3s cubic-bezier(0.4, 0, 0.6, 1) infinite;
+  }
+  
+  .animate-pulse-fast {
+    animation: pulse 1.5s cubic-bezier(0.4, 0, 0.6, 1) infinite;
+  }
+  
+  /* Pattern Backgrounds */
+  .bg-pattern-dots {
+    background-image: radial-gradient(circle at 1px 1px, rgba(0, 0, 0, 0.1) 1px, transparent 0);
+    background-size: 20px 20px;
+  }
+  
+  .bg-pattern-grid {
+    background-image: 
+      linear-gradient(rgba(0, 0, 0, 0.03) 1px, transparent 1px),
+      linear-gradient(90deg, rgba(0, 0, 0, 0.03) 1px, transparent 1px);
+    background-size: 24px 24px;
+  }
+  
+  /* Travel-specific utilities */
+  .travel-badge {
+    background: var(--accent-gradient);
+    color: var(--accent-foreground);
+    padding: 0.25rem 0.75rem;
+    border-radius: 9999px;
+    font-size: 0.75rem;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+  }
+  
+  .destination-card {
+    position: relative;
+    overflow: hidden;
+    border-radius: var(--radius-lg);
+    transition: all var(--transition-normal);
+  }
+  
+  .destination-card::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background: linear-gradient(135deg, transparent 0%, rgba(0, 0, 0, 0.1) 100%);
+    opacity: 0;
+    transition: opacity var(--transition-normal);
+  }
+  
+  .destination-card:hover::before {
+    opacity: 1;
+  }
+  
+  .destination-card:hover {
+    transform: translateY(-4px) scale(1.02);
+    box-shadow: var(--shadow-strong);
+  }
+  
+  /* Enhanced Typography */
+  .text-hero {
+    font-size: clamp(2.5rem, 5vw, 4rem);
+    font-weight: 800;
+    line-height: 1.1;
+    letter-spacing: -0.02em;
+  }
+  
+  .text-display {
+    font-size: clamp(1.875rem, 4vw, 3rem);
+    font-weight: 700;
+    line-height: 1.2;
+    letter-spacing: -0.01em;
+  }
+  
+  .text-heading {
+    font-size: clamp(1.5rem, 3vw, 2.25rem);
+    font-weight: 600;
+    line-height: 1.3;
+  }
+  
+  .text-subheading {
+    font-size: clamp(1.25rem, 2vw, 1.75rem);
+    font-weight: 600;
+    line-height: 1.4;
+  }
+  
+  .text-body-lg {
+    font-size: 1.125rem;
+    font-weight: 400;
+    line-height: 1.75;
+  }
+  
+  .text-body {
+    font-size: 1rem;
+    font-weight: 400;
+    line-height: 1.6;
+  }
+  
+  .text-body-sm {
+    font-size: 0.875rem;
+    font-weight: 400;
+    line-height: 1.5;
+  }
+  
+  .text-caption {
+    font-size: 0.75rem;
+    font-weight: 500;
+    line-height: 1.4;
+    letter-spacing: 0.025em;
+  }
+  
+  /* Travel-themed text styles */
+  .text-travel-hero {
+    background: linear-gradient(135deg, 
+      hsl(221, 83%, 60%) 0%, 
+      hsl(246, 80%, 65%) 40%, 
+      hsl(280, 80%, 65%) 100%
+    );
+    -webkit-background-clip: text;
+    background-clip: text;
+    -webkit-text-fill-color: transparent;
+    font-weight: 800;
+    letter-spacing: -0.02em;
+  }
+  
+  .text-travel-accent {
+    background: linear-gradient(135deg, 
+      hsl(25, 95%, 60%) 0%, 
+      hsl(15, 90%, 65%) 50%, 
+      hsl(35, 95%, 70%) 100%
+    );
+    -webkit-background-clip: text;
+    background-clip: text;
+    -webkit-text-fill-color: transparent;
+    font-weight: 700;
+  }
+  
+  .text-travel-primary {
+    background: var(--primary-gradient);
+    -webkit-background-clip: text;
+    background-clip: text;
+    -webkit-text-fill-color: transparent;
+    font-weight: 600;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+  
+  html {
+    scroll-behavior: smooth;
+  }
+  
+  body {
+    @apply bg-background text-foreground font-sans;
+    font-feature-settings: 'rlig' 1, 'calt' 1;
+    text-rendering: optimizeLegibility;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+  
+  /* Enhanced Card Styles */
+  .card {
+    @apply shadow-[var(--card-shadow)] transition-all duration-300 hover:shadow-[var(--card-shadow-hover)];
+    backdrop-filter: blur(10px);
+    -webkit-backdrop-filter: blur(10px);
+  }
+  
+  /* Glassmorphism Card */
+  .card-glass {
+    background: var(--glass-bg);
+    border: 1px solid var(--glass-border);
+    backdrop-filter: blur(16px);
+    -webkit-backdrop-filter: blur(16px);
+    box-shadow: var(--glass-shadow);
+    border-radius: var(--radius-lg);
+  }
+  
+  /* Button improvements */
+  button, .btn {
+    @apply transition-all duration-200 transform active:scale-[0.98];
+  }
+  
+  /* Gradient text for headings */
+  .gradient-heading {
+    @apply bg-gradient-to-r from-primary to-primary/60 bg-clip-text text-transparent;
+  }
+  
+  /* Enhanced headings */
+  h1, h2, h3, h4, h5, h6 {
+    @apply font-bold tracking-tight;
+  }
+  
+  h1 {
+    @apply text-4xl md:text-5xl lg:text-6xl;
+    background: var(--primary-gradient);
+    -webkit-background-clip: text;
+    background-clip: text;
+    -webkit-text-fill-color: transparent;
+  }
+  
+  h2 {
+    @apply text-3xl md:text-4xl;
+  }
+  
+  h3 {
+    @apply text-2xl md:text-3xl;
+  }
+  
+  /* Custom scrollbar */
+  ::-webkit-scrollbar {
+    width: 10px;
+    height: 10px;
+  }
+  
+  ::-webkit-scrollbar-track {
+    @apply bg-secondary/30 rounded-full;
+  }
+  
+  ::-webkit-scrollbar-thumb {
+    @apply bg-primary/50 rounded-full hover:bg-primary/70 transition-all duration-200;
+    background-clip: padding-box;
+    border: 2px solid transparent;
+  }
+  
+  ::-webkit-scrollbar-corner {
+    @apply bg-transparent;
+  }
+  
+  /* Selection styles */
+  ::selection {
+    @apply bg-primary/20 text-primary-foreground;
+  }
+  
+  /* Focus styles */
+  :focus-visible {
+    @apply outline-none ring-2 ring-primary ring-offset-2 ring-offset-background;
+  }
+  
+  /* Animation utilities */
+  .animate-in {
+    animation: animateIn 0.3s ease-out;
+  }
+  
+  .animate-slide-up {
+    animation: slideUp 0.5s ease-out;
+  }
+  
+  .animate-fade-in {
+    animation: fadeIn 0.6s ease-out;
+  }
+  
+  .animate-scale-in {
+    animation: scaleIn 0.3s ease-out;
+  }
+  
+  @keyframes animateIn {
+    from {
+      opacity: 0;
+      transform: translateY(10px);
+    }
+    to {
+      opacity: 1;
+      transform: translateY(0);
+    }
+  }
+  
+  @keyframes slideUp {
+    from {
+      opacity: 0;
+      transform: translateY(30px);
+    }
+    to {
+      opacity: 1;
+      transform: translateY(0);
+    }
+  }
+  
+  @keyframes fadeIn {
+    from {
+      opacity: 0;
+    }
+    to {
+      opacity: 1;
+    }
+  }
+  
+  @keyframes scaleIn {
+    from {
+      opacity: 0;
+      transform: scale(0.95);
+    }
+    to {
+      opacity: 1;
+      transform: scale(1);
+    }
+  }
+}

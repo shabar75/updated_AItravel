@@ -1,0 +1,1 @@
+// This file will be deleted - Chat functionality has been removed

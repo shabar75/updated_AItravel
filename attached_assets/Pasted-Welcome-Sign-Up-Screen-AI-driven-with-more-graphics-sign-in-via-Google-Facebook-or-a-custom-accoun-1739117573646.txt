@@ -1,0 +1,377 @@
+Welcome/Sign-Up Screen AI driven with more graphics sign in via Google, Facebook, or a custom account
+Purpose: Introduce users to the app and offer personalized recommendations based on their preferences.
+Features:
+Sign Up/Login: Options to sign in via Google, Facebook, or a custom account. New users can sign up quickly.
+Welcome Message: “Welcome to AITravelGlobe! Your one-stop solution for flights, rides, and dining.”
+Personalization: Ask users for basic preferences like flight class, budget range, favorite cuisines, etc. This will enhance the travel recommendations in later steps.
+Interaction Flow:
+Quick Sign-up: User logs in via Google/Facebook or creates an account.
+Profile Setup: Users enter preferences for future customization (e.g., economy class flights, vegetarian cuisine, QuickRide options).
+Continue to Main Dashboard.
+2. Main Dashboard
+Purpose: This is the heart of the app where users can access all services at once.
+Features:
+Navigation Bar:
+oFlight Booking
+oHotel Booking
+oQuickRide Booking
+oRestaurant Reservations/Dining
+oMy Bookings
+oProfile & Settings
+Search Bar: To quickly start booking a flight, hotel, or QuickRide.
+Suggestions: Dynamic suggestions based on past travel or preferences (e.g., “You may like restaurants near your destination”).
+Recently Viewed: Recent searches or bookings for flights, hotels, or QuickRides.
+Interaction Flow:
+Users can easily tap to access any service (flight, hotel, ride, or dining) from the dashboard.
+Quick summary of their ongoing or upcoming bookings displayed on the home screen.
+3. Flight Booking
+Purpose: Allow users to search and book flights to their destination.
+Features:
+Search Fields: Departure city, destination city, dates, number of passengers, class (economy, business, etc.).
+Filter Options:
+oPrice Range
+oFlight Duration
+oAirlines
+oDirect flights vs. layovers
+oFlight Time
+Flight Options Display: Show a list of flights with prices, durations, and the airline.
+Detailed Flight View: Users can tap on a specific flight to see detailed information, including amenities, layovers, and baggage policies.
+Interaction Flow:
+User enters flight details in the search bar (e.g., “New York to Paris, 10th May to 17th May, 1 Passenger”).
+Results are displayed with sorting options (price, duration, etc.).
+After selecting a flight, users can proceed to book by entering passenger details and payment information.
+4. Hotel Booking
+Purpose: Users can book a hotel in the destination city.
+Features:
+Search: Destination, check-in/check-out dates, number of guests.
+Filter Options:
+oPrice Range
+oHotel Type (budget, luxury, etc.)
+oRatings and Reviews
+oAmenities (WiFi, Pool, Parking, etc.)
+Hotel Options Display: Display results with a thumbnail image, star rating, price per night, and location on a map.
+Hotel Details Page: Clicking on a hotel shows detailed info, customer reviews, photos, and policies (cancellation, check-in/out time).
+Map View: Users can view nearby attractions, restaurants, and points of interest.
+Interaction Flow:
+User enters location and check-in/check-out dates.
+Hotel list is shown, with the ability to sort by price or rating.
+After selecting a hotel, users are directed to a booking page where they enter details and make a payment.
+5. QuickRide Booking
+Purpose: Book a ride from the airport to the hotel or any destination.
+Features:
+Ride Type Selection: QuickRide Standard, QuickRide Plus, QuickRide Premium, or other available options.
+Pickup & Drop-off Locations: Auto-detected or user can manually enter location.
+ETA: Estimated Time of Arrival and fare estimate for the ride.
+Payment Integration: Users can use the same payment info stored for flights and hotels.
+Ride Tracking: Track your QuickRide ride in real-time with an interactive map showing driver location and ETA.
+Interaction Flow:
+From the dashboard, users can tap on "Book Ride."
+Input pickup and drop-off locations or use current location.
+Choose a ride type and confirm booking.
+Ride is booked, and users can track in real-time or make changes to the ride if necessary.
+6. Restaurant Reservations
+Purpose: Find dining options near the user or destination and book reservations or order via delivery.
+Features:
+Restaurant Search: Users can search for restaurants by cuisine (Italian, Asian, etc.), rating, or specific restaurant name.
+Filter Options:
+oPrice Range
+oCuisine Type
+oRatings & Reviews
+oDelivery/Takeout Options
+Restaurant List: Show options with restaurant name, thumbnail image, rating, and the option to book a table or order food.
+Reservation Booking: Users can directly make reservations at the restaurant.
+QuickRide Eats Integration: Option to order food directly through QuickRide Eats for delivery.
+Interaction Flow:
+Users search for restaurants by location or cuisine.
+A list of available options is displayed with dining or delivery options.
+If booking a table, users select a time, number of people, and confirm.
+For food delivery, users can add dishes to a cart and proceed to checkout.
+7. My Bookings/Itinerary Screen
+Purpose: A consolidated view of all current bookings for flights, hotels, QuickRides, and dining.
+Features:
+Trip Summary: Shows an overview of all the booked services, with dates, prices, and booking IDs.
+Editable Options: Ability to edit, reschedule, or cancel bookings.
+Upcoming & Past Bookings: Toggle between future and past trips.
+Notifications: Alerts for flight delays, changes in QuickRide availability, or dining reservations.
+Interaction Flow:
+All bookings (flights, hotels, rides, restaurants) are visible on a single screen.
+Users can tap to view or manage each service (e.g., changing flight dates, canceling a QuickRide ride).
+8. Profile and Settings Screen
+Purpose: Manage user preferences, payment options, and account settings.
+Features:
+Profile Info: Edit personal information like email, phone number, and preferences (e.g., food preferences, preferred ride type).
+Payment Methods: Users can add, edit, or remove payment options for seamless booking.
+Notifications: Set preferences for receiving alerts about upcoming trips, special deals, or updates.
+Travel History: View past trips and make new bookings based on them.
+Interaction Flow:
+Tap on the profile icon to access settings.
+Modify personal info, preferences, or payment methods.
+Save changes and return to the main screen.
+○Flights
+■Flight Search: User will enter travel details such as departure city, destination, travel dates, and number of passengers.
+■Filter Options: Users will apply filters for direct flights, stopovers, airlines,
+
+departure/arrival times, and price range. User will also have an option of sort by:
+●Best
+●Cheapest First
+●Fastest First
+●Outbound: Departure Time
+●Return: Departure Time
+■Detailed Flight Listings
+●Flight Results: The platform will display all available flights for selected criteria, showing airline names, flight numbers, departure and arrival times, duration, and layovers.
+●Price Display: It will show the ticket prices for each flight, including a breakdown of base fare, taxes, and additional fees.
+●Fare Types: Users will view different fare options such as Economy, Premium Economy, Business Class, and First Class.
+●Offers & Discounts: Registered users will view applicable promo codes, discounts, and exclusive deals available for flights.
+■Fare Comparison and Flight Options
+●Compare Flights: Users will be able to do side-by-side comparison of multiple flight options based on price, duration, and layovers.
+●Flexible Date Search: They will check flight prices for nearby dates if the user is flexible with travel dates.
+●Special Offers: Registered users may see special fare categories like "Lowest Fare" or “Best Value" flights.
+■Detailed Flight Information
+●Flight Details Page: Clicking on a flight shows a detailed breakdown of flight duration, layovers, baggage policies, and in-flight amenities.
+●Seat Selection: Users will view seat maps and select preferred seats (with additional charges, if applicable).
+●Baggage and Meal Preferences: They will view and customize
+
+○Hotels
+■Hotel Search: Users will search for hotels based on location, travel dates, number of guests, and preferences (e.g., family, solo, business trip).
+■Filter Options: Users will apply filters for:
+●Hotel rating (stars)
+●Price range
+●Amenities (Wi-Fi, parking, pool, gym, etc.)
+●Guest reviews and family-friendly options
+●Location-based proximity to landmarks
+●Sort By:
+○Best Matches
+○Cheapest First
+
+○Highest Rated
+○Nearest to Destination
+■Hotel Options: The platform will display a variety of hotel options including:
+●Luxury Hotels
+●Budget Hotels
+●Boutique Hotels
+●Other Stay Options: Users will also view alternative accommodations like serviced apartments, hostels, or vacation rentals.
+■Detailed Hotel Listings: The platform will display all available hotels for the selected criteria, showing:
+●Hotel name, star rating, and guest reviews
+●Room types, availability, and photos
+●Hotel address and proximity to landmarks
+■Hotel Facilities: For each hotel option, the platform will display details on the available facilities, such as:
+●Free Wi-Fi
+●Swimming Pool
+●Gym/Fitness Center
+●On-site Restaurant
+●Complimentary Breakfast
+●Parking
+●Pet-Friendly Services
+■Price Display
+●Display total room price, including a breakdown of base room rate, taxes, and any additional fees (service charge, city tax).
+●Options for refundable and non-refundable rates will be shown.
+■Room Types & Details:
+●Users will view different room options such as standard, deluxe, suite, and family rooms, with details on capacity and room
+
+amenities. Users will also see room-specific amenities, such as:
+○In-room Entertainment (TV, streaming services)
+○View (city view, sea view)
+■Offers & Discounts: Registered users will view available discounts, special offers, and loyalty program benefits.
+■Fare Comparison and Hotel Options
+●Compare Hotels: Users will compare multiple hotels based on price, location, amenities, and guest reviews.
+●Flexible Date Search: Users will check hotel prices for alternative dates if they are flexible with check-in or check-out times.
+●Special Offers: Users will see "Lowest Price" or "Best Value" deals for specific hotels.
+■Detailed Hotel Information
+●Hotel Details Page: Clicking on a hotel will show a detailed breakdown, including:
+○Room facilities, guest reviews, nearby attractions, and detailed pricing.
+○Images of the rooms and hotel facilities, including maps and distances to popular locations.
+■Room Selection: Users will view available room configurations and choose the room type (e.g., king bed, twin beds).
+■Additional Preferences: Users will add special requests like extra beds, early check-in, or late check-out (based on availability).
+■Proceed to Payment
+●After selecting the room, the user will click "Book Now" or "Proceed to Payment".
+●The system will verify the booking details and initiate the API request to handle payment.
+■Redirect to External Payment Gateway: The API will redirect the user to the hotel’s payment gateway or a third-party provider payment page.
+●Payment Page Display:
+
+○Final hotel booking details (breakdown of room rate, taxes, and fees)
+○Payment options (credit card, debit card, UPI, etc.)
+○Secure payment form to complete the transaction.
+
+○Cab Services: Users will enter pickup location, destination, and ride time (immediate or scheduled for later).
+■Filter Options: Users will apply filters for:
+●Vehicle type (Economy, Premium, SUV, etc.)
+●Ride options (shared ride, private ride)
+●Price range and time of travel
+■Sort By
+●Fastest Pickup Time
+●Cheapest First
+■Detailed Cab Listings
+●Cab Results: The platform will display available cabs from various providers, showing:
+○Vehicle type, and ride details (pickup time, drop-off time, estimated duration).
+○Real-time fare estimates and surge pricing information.
+■Price Display: Display the total ride fare, including a breakdown of the base fare, taxes, and additional charges (e.g., peak time surcharge, tolls).
+■Cab Types: Users will see options such as Economy, Premium, SUV, and shared ride with details about capacity and additional services (e.g., Wi-Fi, bottled water).
+■Offers & Discounts: Registered users will view any available ride discounts, promo codes, and loyalty program benefits.
+■Fare Comparison and Cab Options:
+●Compare Cabs: Users will compare multiple cab options based on
+
+price, ride duration, driver rating, and pickup time.
+●Flexible Pickup Time: Users will check for cheaper ride options at different times.
+●Special Offers: Users may see "Lowest Fare" or "Best Driver" ride recommendations.
+■Detailed Cab Information
+●Cab Details Page: Clicking on a cab will show:
+○Ride duration, estimated time of arrival (ETA), driver profile, and vehicle details.
+○Fare breakdown including any tolls, surcharges, and additional services.
+■Proceed to Booking: After selecting the ride, the user clicks "Book Now" or "Proceed to Payment". The system confirms the booking and initiates payment processing through the cab service API.
+■Redirect to External Payment Gateway: The user is redirected to the external cab provider’s payment gateway.
+●Payment Page Display:
+○Final cab booking details (fare breakdown, surcharges)
+○Payment options (credit card, debit card, UPI, etc.)
+○Secure payment form to complete the transaction.
+●Payment Confirmation: After payment, the user is redirected back to the app. The booking confirmation and driver contact details will be displayed, and the ride will be stored in the user’s profile for tracking.
+■Cab Driver information: This feature provides users with essential details about their assigned cab driver, ensuring a safe and informed experience for every ride.
+●Driver Profile
+○Name & Photo: Users will view the driver's name and photo, helping them easily identify the driver upon pickup.
+○Contact Information: The feature will display the driver's
+
+contact number, allowing users to communicate directly for any last-minute instructions or updates regarding the pickup.
+●Safety Features
+○Emergency Contact Option: In case of emergencies, users can access a quick-contact button to reach the cab service's support team or emergency services.
+○Trip Sharing: Users will have the option to share their trip details with friends or family, ensuring an added layer of safety.
+■Report Issues: If there are any issues during the ride, users will report them through the platform for quick resolution.
+○Other/Miscellaneous Services: Users will enter preferences for specific activities (tours, amusement parks, recreational activities) including location, dates, and participant details (e.g., family members, children, or group size).
+■Filter Options: Users will apply filters for:
+●Activity type (e.g., adventure sports, sightseeing tours, amusement parks)
+●Price range and user ratings
+●Group size and family-friendly activities
+■Sort By
+●Best-rated Experiences
+●Cheapest First
+●Closest to Current Location
+■Detailed Service Listings
+●Service Results: The platform will display available services (e.g., tours, amusement parks, recreational activities) showing:
+○Name of the service provider, description, and reviews
+○Activity details (duration, location, required age, or physical fitness level)
+■Price Display: The platform will display the total price for each service,
+
+including a breakdown of base price, taxes, and additional fees.
+■Service Types: Users will view different service types such as:
+●Guided	tours,	sightseeing,	extreme	sports,	spa	packages, amusement parks
+●Each service will have a detailed description of what’s included.
+■Offers & Discounts: Registered users will view applicable discounts, promo codes, and special deals for tours or activities.
+■Fare Comparison and Service Options:
+●Compare Services: Users will compare multiple activities or service providers based on price, reviews, and availability.
+●Flexible Dates: Users will view availability and price differences for activities on alternate dates.
+■Detailed Service Information
+●Service Details Page: Clicking on a service will show:
+○Activity details (description, duration, included services)
+○Price breakdown and any additional fees.
+○Reviews and ratings from previous participants.
+■Proceed to Booking: After selecting the service, the user will click "Book Now" or "Proceed to Payment". The system verifies the user’s booking details and initiates the API request to process the payment.
+■Redirect to External Payment Gateway: The user is redirected to the service provider’s payment page or third-party payment gateway.
+●Payment Page Displays:
+○Final booking details (price breakdown, taxes, and fees)
+○Payment options (credit card, debit card, UPI, etc.)
+○Secure payment form to complete the transaction.
+●Payment Confirmation:
+○After completing the payment, the user is redirected back to the app.
+○The booking confirmation and service voucher will be stored in the user’s profile for reference.
+
+■For Example
+●Entry Fees: If the users selects any of the attraction/activity then the app will show the entry fee details for the attraction, including:
+○Ticket Prices: Adult, child, senior citizen rates.
+○Group Discounts: If applicable for family or group bookings.
+○Special Passes: Offers like seasonal passes, VIP tickets, or fast-track entry.
+●Timings to Visit
+○Opening Hours: It will display the opening and closing times for the attraction.
+○Close Time: It will show the closing time of the attraction, ensuring the user plans the visit accordingly.
+●Booking Tickets: Users will be able to book tickets directly from the app. The app will also allow booking of special passes (e.g., VIP or fast passes for amusement parks) to avoid queues.
+●Travel Time and Distance
+○Travel Time Calculation: The app will calculate real-time travel time from the user’s current location to the attraction based on current traffic and the user’s mode of transportation.
+○Distance: It will show the distance to the attraction (e.g., 5 km away), with both walking and driving options displayed. It will display a map of the route using Google/Apple Maps for navigation.
+●Book Cabs
+○Cab Booking Integration: It will provide an option to book a cab directly from the app, based on the user’s real-time location. The app will show:
+■Cab Options: Standard, premium, shared, or luxury ride options.
+■Estimated Fare: Approximate cost for the ride.
+
+■Pickup Time: Real-time estimates for cab arrival.
+●Additional Features and Information
+○Amenities at the Park/Monument/Adventure Spots: The app will display information about available amenities at the destination, such as:
+■Food Courts: List nearby restaurants or food stalls within the park.
+■Parking: Information on parking availability and fees.
+■Restrooms: Locations of restrooms at the venue.
+○Peak Hours: The app will highlight peak hours (e.g., weekends or holidays) when the attraction might be crowded, helping users plan their visit during less busy times.
+○Reviews and Ratings: Show user reviews and ratings of the attraction, including feedback on facilities, cleanliness, and visitor experience.
+○Suggested Activities: The app will suggest nearby attractions, restaurants, or cafes to visit before or after the main activity. For amusement parks, it could highlight rides and shows based on user preferences (e.g., family-friendly rides or thrill rides).
+●Itinerary Integration
+○Add to Itinerary: Once the user selects an amusement park, monument, or other attractions, the app will automatically add it to their itinerary, syncing with their calendar and planning around other activities.
+○AI-driven itinerary planning, recommendation engine, chatbot. 
+○Travel Time: The itinerary will adjust travel time to fit the user’s schedule, factoring in current traffic and distance.
+■For Example: If the users selects any of the restaurants/cafes then the app will show the details which will include:
+●Search Filters
+
+○Cuisine Type: Users will filter by cuisine (e.g., Italian, Chinese, Fast Food, Vegan, etc.).
+○Price Range/Budget: Users will select a price range to find options that fit their budget.
+○Location/Proximity: Restaurants and cafes will be displayed based on proximity to the user’s current location or the destination they are visiting.
+○Special Diet Options: Filters for dietary preferences such as vegetarian, vegan, gluten-free, etc.
+●Sort Options: Users will narrow down the search by selecting any of the below mentioned option:
+○Best-rated restaurants
+○Cheapest first
+○Closest to current location
+○Most popular options
+●Detailed Restaurant/Cafe Information: Users will choose a restaurant or cafe from the available list.
+○Menu Display
+■Menu Categories: The app will display the full menu categorized into:
+●Appetizers
+●Main Course
+●Desserts
+●Beverages
+●Specials
+■Price per Dish: Each dish will have a clearly displayed price.
+●Reviews and Ratings: The platform will show user reviews and ratings for each restaurant or cafe. Feedback on food quality, service, atmosphere, and value for money.
+●User-Specific Restaurant Recommendations
+
+○Budget-Based Suggestions: The app will recommend restaurants/cafes that fit the user’s selected budget (e.g., “Best Restaurants Under Rs 2000”).
+○Cuisine Preferences: Based on past choices or selected filters, the app will recommend nearby restaurants that serve the user’s preferred type of food (e.g., “Top Vegan Restaurants Near You”).
+●Location and Distance Information: The app will display the distance from the user’s current location to each restaurant. Users will view walking/driving times via Google/Apple Maps integration.
+○Proximity to Other Activities: If the user has an itinerary, the app will recommend restaurants near their booked activities (e.g., near a tourist attraction, museum, or hotel).
+●Mobile Calendar Integration
+○Sync with Google/Apple Calendar: The app will sync with the user’s Google or Apple Calendar to pull in any scheduled events, meetings, or appointments. This will show upcoming calendar events within the app, such as:
+■Business meetings, personal appointments, or reminders for important dates.
+■These will appear in the user's trip itinerary, ensuring that travel plans do not conflict with scheduled events.
+○Calendar-Based Suggestions: Based on the user's availability (free time between meetings, etc.), the app will recommend activities:
+■Short Activities: Quick activities like visiting a nearby café, museum, or a quick city tour.
+■Longer Activities: For days with more free time, the app might suggest full-day trips, amusement parks, or extended sightseeing tours.
+○Real-Time Updates: As events in the user’s calendar are modified (added, removed, or rescheduled), the app will adjust the travel itinerary dynamically. The app will notify users about upcoming events from their calendar and prompt them with related activities or transport options.
+
+●Location Services Integration: The app will use Google/Apple Location Services to detect the user's real-time location.
+○Display Nearby Services
+■Nearby Flights/Hotels/Cabs: The app will suggest the nearest airport, available hotels, and ride options based on the user’s current location.
+■Local Attractions: Show nearby tourist spots, restaurants, amusement parks, and shopping centers in proximity to the user’s location.
+○Location-Based Itinerary Adjustments
+■Distance and Travel Time Calculations
+●Sync with Google/Apple Maps: The app will use Google/Apple Maps to provide accurate, real-time travel times based on the user’s current location.
+●Directions to Destinations: The app will offer turn-by-turn directions for destinations such as hotels, airports, tourist attractions, or booked activities.
+●Distance Calculation: The app will calculate the distance between the user’s location and their destination, displaying estimated travel time whether the user is walking, driving, or using public transport using maps.
+■Traﬃc-Based Adjustments
+●Real-Time Traﬃc Updates: The app will leverage traffic data from Google/Apple Maps to adjust travel times based on current road conditions (e.g., traffic jams, road closures).
+●Alternative Routes: If traffic is heavy, the app will suggest faster alternative routes or transport modes (e.g., public transport instead of driving).
+■Public Transport Options
+●Local Public Transport Information: The app will show available public transport options, such as buses, trains, or metro systems, by syncing with Google/Apple Maps.
+●Time-to-Arrival: It will display real-time arrival times for public
+
+transport options and recommend the best routes to the destination.
+■Geo-Specific Recommendations with Maps Integration
+●Dynamic Suggestions
+○Location-Based Recommendations: As the user moves, the app will continuously sync with Google/Apple Maps to suggest nearby restaurants, cafes, landmarks, or events based on their real-time location.
+○POI (Points of Interest) Suggestions: If a user is near a popular landmark or attraction, the app will provide detailed information, directions, and recommendations for activities like guided tours or nearby dining options.
+○Event and Activity Alerts: The app will recommend upcoming local events or activities based on the user's location and preferences.
+●Wishlist: The wishlist feature will allow users to save and manage their preferred services, making it easier to track and revisit options they are interested in.
+○Save Favorites: Users will add flights, hotels, or other services to their wishlist by clicking a “Save” or “Add to Wishlist” button. This creates a personalized collection of preferred options.
+○Easy Access: The wishlist is easily accessible from the user’s account dashboard. Users will view their saved items anytime and from any device.
+○Compare Options: Users will compare their saved services side-by-side to evaluate factors like pricing, features, and availability. This makes it easier to choose the best option.
+○Quick Booking: When ready to book, users will quickly proceed with their reservations directly from the wishlist. This streamlines the booking process and helps users complete transactions efficiently.
+●Personal Recommendations: This section will deliver customized suggestions for services such as hotels, flights, adventure activities, and local attractions. These recommendations will be based on several factors, including:
+
+○User Preferences: The app will analyze the user’s saved preferences, previous bookings, and search history to suggest services that align with their interests and past choices. By tracking the user’s interactions with the app, such as the services they view frequently or the types of activities they show interest in, the app will refine its recommendations to better match their tastes.
+○Location-Based Suggestions: The app will offer recommendations based on the user's current or upcoming location, ensuring that suggested services are relevant and convenient for their travel plans.
+○Trending and Popular Services: Users will receive suggestions for highly rated and trending services or experiences in their destination, helping them discover popular and well-reviewed options.
+○Personalized Alerts: The app will notify users of special deals, discounts, or new services that match their profile and preferences, ensuring they don’t miss out on opportunities that may be of interest.
+
+baggage allowances, add extra luggage, or pre-book meals for the flight.
+Profile and Settings Screen (AI-Driven) with Payment Integration AI Features: 1. Predictive Personalization: o Based on user data, the app suggests default settings for preferences, such as preferred meal types, ride options, and payment methods (e.g., credit card, digital wallets). 2. Smart Payment Integration: o AI tracks the user’s previous payment methods across different services and recommends the fastest checkout option based on usage history. o For new users, AI helps guide the setup of payment methods in a seamless manner (e.g., “Would you like to add a card for quick booking?”). 3. Seamless Payment Experience: o When booking flights, hotels, rides, or dining, AI automatically selects the most frequent or most secure payment method, offering an option to change it if needed. o AI predicts the preferred payment currency based on user’s location and past usage. 4. Transaction History & Insights: o The AI can show past transaction summaries or trends (e.g., frequent hotel bookings in a certain region) and provide relevant offers based on the payment history. 5. One-Click Payment Setup: o AI identifies the payment method used for a recent transaction and prompts for one-click use on future bookings, removing the friction of entering details again. Interaction Flow: 1. Customizable Settings: o Users can adjust profile settings such as favorite meal types, ride preferences, and payment methods directly from the Profile screen. o Payment methods are shown clearly with options for adding or removing cards, PayPal, or other wallet integrations. 2. Instant Profile Updates: o Changes to payment methods or other preferences are reflected immediately across the platform, ensuring consistency for future bookings. 3. Payment Confirmation: o When completing a booking, users receive an instant, AI-powered payment confirmation with a summary of charges (flights, rides, hotel). The AI highlights any discounts or loyalty points applied. o The system offers a summary of the best payment options for upcoming bookings, recommending whether the user should use loyalty points, cards, or alternative payment methods for a better experience. Benefits of Adding Payment Part to Profile and Settings: • Enhanced Convenience: Users can quickly manage payments across all travelrelated services in one place, reducing friction. • Personalized Payment Recommendations: The AI suggests optimal payment methods, saving time and enhancing satisfaction. • Security & Smooth Transactions: The system ensures a seamless, secure, and quick checkout, leveraging AI to provide a personalized and frictionless experience.

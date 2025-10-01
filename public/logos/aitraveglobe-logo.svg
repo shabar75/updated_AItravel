@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <!-- Globe background -->
+  <circle cx="12" cy="12" r="10" fill="#3B82F6" />
+  
+  <!-- Globe grid lines -->
+  <path d="M12 2C17.5228 2 22 6.47715 22 12C22 17.5228 17.5228 22 12 22" stroke="white" stroke-width="1" stroke-linecap="round" stroke-opacity="0.6" />
+  <path d="M12 2C6.47715 2 2 6.47715 2 12C2 17.5228 6.47715 22 12 22" stroke="white" stroke-width="1" stroke-linecap="round" stroke-opacity="0.6" />
+  <path d="M2 12H22" stroke="white" stroke-width="1" stroke-opacity="0.6" />
+  <path d="M12 2V22" stroke="white" stroke-width="1" stroke-opacity="0.6" />
+  
+  <!-- Plane -->
+  <path d="M17 10L13 12L17 14L13 13.5V16L10 14V13L6 11.5L10 10V9L13 7V9.5L17 10Z" fill="#EF4444" />
+  
+  <!-- AI text -->
+  <path d="M8 14.5L9 15.5H7L8 14.5Z" fill="white" />
+  <path d="M7.5 16.5H8.5V17.5H7.5V16.5Z" fill="white" />
+  <path d="M9.5 16.5H11.5V17.5H10.5V18.5H9.5V16.5Z" fill="white" />
+  
+  <!-- Gradient overlay -->
+  <circle cx="12" cy="12" r="10" fill="url(#paint0_linear)" fill-opacity="0.2" />
+  
+  <defs>
+    <linearGradient id="paint0_linear" x1="2" y1="2" x2="22" y2="22" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#3B82F6" />
+      <stop offset="0.5" stop-color="#A855F7" />
+      <stop offset="1" stop-color="#EF4444" />
+    </linearGradient>
+  </defs>
+</svg>
